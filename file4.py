@@ -1,1 +1,1 @@
-Exercise 3
+print("Exercise 3")
