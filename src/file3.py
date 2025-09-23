@@ -1,1 +1,1 @@
-Example 2
+print("Example 2")
